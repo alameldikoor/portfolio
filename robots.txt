@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alameldikoor.github.io/portfolio/sitemap.xml
